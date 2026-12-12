@@ -1,0 +1,57 @@
+name = "statute"
+description = "Statute-style counting: semicolons and colons end sentences; hyphenated words, contractions and number-letter groups are one word; headings, captions and exempt text are excluded."
+
+[[rule]]
+id = "sentence.terminators"
+value = ".?!;:"
+description = "Characters that end a sentence."
+
+[[rule]]
+id = "sentence.protect-numbers"
+value = true
+description = "A terminator between two letters or digits (3.5, 10:30) does not end a sentence."
+
+[[rule]]
+id = "sentence.protect-abbreviations"
+value = true
+description = "A period inside a listed abbreviation (e.g., Inc., U.S.) does not end a sentence."
+
+[[rule]]
+id = "sentence.protect-list-markers"
+value = true
+description = "A period after a list marker at the start of a sentence (1., a., iv.) does not end a sentence."
+
+[[rule]]
+id = "word.hyphenated"
+value = "single"
+description = "A hyphenated word is one word; its syllables are the sum of its parts."
+
+[[rule]]
+id = "word.number-letter-groups"
+value = true
+description = "A token containing a digit (12-month, $1,000) is one word."
+
+[[rule]]
+id = "word.contractions"
+value = "single"
+description = "A contraction (can't, insured's) is one word."
+
+[[rule]]
+id = "syllable.numbers-symbols-one"
+value = true
+description = "Numbers, symbols and acronyms or abbreviations count one syllable."
+
+[[rule]]
+id = "exclude.headings"
+value = true
+description = "Heading text is not counted."
+
+[[rule]]
+id = "exclude.captions"
+value = true
+description = "Caption text is not counted."
+
+[[rule]]
+id = "exclude.exempt"
+value = true
+description = "Mandated statutory text marked exempt is not counted."

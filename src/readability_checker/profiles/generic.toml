@@ -1,0 +1,57 @@
+name = "generic"
+description = "Generic readability-tool counting: sentences end at . ? !; words split on whitespace and hyphens; headings, captions and exempt text are all counted."
+
+[[rule]]
+id = "sentence.terminators"
+value = ".?!"
+description = "Characters that end a sentence."
+
+[[rule]]
+id = "sentence.protect-numbers"
+value = false
+description = "A terminator between two letters or digits (3.5, 10:30) does not end a sentence."
+
+[[rule]]
+id = "sentence.protect-abbreviations"
+value = false
+description = "A period inside a listed abbreviation (e.g., Inc., U.S.) does not end a sentence."
+
+[[rule]]
+id = "sentence.protect-list-markers"
+value = false
+description = "A period after a list marker at the start of a sentence (1., a., iv.) does not end a sentence."
+
+[[rule]]
+id = "word.hyphenated"
+value = "split"
+description = "A hyphenated word is split into one word per part."
+
+[[rule]]
+id = "word.number-letter-groups"
+value = false
+description = "A token containing a digit is split at hyphens like any other token."
+
+[[rule]]
+id = "word.contractions"
+value = "single"
+description = "A contraction (can't, insured's) is one word."
+
+[[rule]]
+id = "syllable.numbers-symbols-one"
+value = false
+description = "Acronyms and abbreviations are syllabified letter by letter like any other word."
+
+[[rule]]
+id = "exclude.headings"
+value = false
+description = "Heading text is counted."
+
+[[rule]]
+id = "exclude.captions"
+value = false
+description = "Caption text is counted."
+
+[[rule]]
+id = "exclude.exempt"
+value = false
+description = "Text marked exempt is counted."

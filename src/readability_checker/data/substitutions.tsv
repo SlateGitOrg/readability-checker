@@ -1,0 +1,178 @@
+# phrase<TAB>plain replacement. Matching is case-insensitive on whole words; no replacement
+# contains another entry's phrase, so edits never cascade.
+terminate	end
+terminates	ends
+terminated	ended
+terminating	ending
+termination	end
+commence	start
+commences	starts
+commenced	started
+commencing	starting
+commencement	start
+prior to	before
+subsequent to	after
+pursuant to	under
+in accordance with	under
+in the event that	if
+in the event of	if there is
+in the case of	for
+with respect to	about
+with regard to	about
+for the purpose of	to
+for the purposes of	to
+due to the fact that	because
+by reason of	because of
+on the grounds that	because
+notwithstanding	despite
+utilize	use
+utilizes	uses
+utilized	used
+utilizing	using
+utilization	use
+remuneration	pay
+compensation	pay
+reimburse	repay
+reimburses	repays
+reimbursed	repaid
+reimbursement	repayment
+indemnify	cover
+indemnifies	covers
+indemnified	covered
+indemnification	cover
+obtain	get
+obtains	gets
+obtained	got
+purchase	buy
+purchases	buys
+purchased	bought
+require	need
+requires	needs
+required	needed
+requirement	need
+requirements	needs
+provide	give
+provides	gives
+provided that	if
+furnish	give
+furnishes	gives
+furnished	given
+submit	send
+submits	sends
+submitted	sent
+submission	filing
+notify	tell
+notifies	tells
+notified	told
+notification	notice
+cease	stop
+ceases	stops
+ceased	stopped
+attempt	try
+attempts	tries
+attempted	tried
+demonstrate	show
+demonstrates	shows
+demonstrated	showed
+endeavor	try
+sufficient	enough
+additional	more
+approximately	about
+assistance	help
+assist	help
+assists	helps
+beneficial	helpful
+consequently	so
+therefore	so
+nevertheless	still
+accordingly	so
+thereafter	then
+hereinafter	later
+heretofore	until now
+aforementioned	earlier
+inasmuch as	since
+at the time of	when
+at the present time	now
+during the course of	during
+in conjunction with	with
+in addition to	besides
+in excess of	over
+in lieu of	instead of
+in order to	to
+is able to	can
+is unable to	cannot
+is required to	must
+is permitted to	may
+is entitled to	may
+shall	must
+whereas	while
+purported	claimed
+constitute	make up
+constitutes	makes up
+comprise	include
+comprises	includes
+encompass	include
+encompasses	includes
+designate	name
+designates	names
+designated	named
+modify	change
+modifies	changes
+modified	changed
+modification	change
+amend	change
+amends	changes
+amended	changed
+amendment	change
+supplement	add to
+supplemental	extra
+disclose	tell
+discloses	tells
+disclosed	told
+disclosure	notice
+forfeit	lose
+forfeits	loses
+forfeited	lost
+forfeiture	loss
+expiration	end
+expire	end
+expires	ends
+expired	ended
+renewal	renewing
+discontinue	stop
+discontinues	stops
+discontinued	stopped
+adjudicate	decide
+adjudicates	decides
+adjudicated	decided
+adjudication	decision
+ascertain	find out
+ascertains	finds out
+ascertained	found out
+verify	check
+verifies	checks
+verified	checked
+verification	check
+remit	pay
+remits	pays
+remitted	paid
+remittance	payment
+endorse	approve
+procure	get
+procures	gets
+procured	got
+residence	home
+residency	home
+physician	doctor
+physicians	doctors
+hospitalization	hospital stay
+medication	medicine
+medications	medicines
+commencing on	starting on
+accrue	build up
+accrues	builds up
+accrued	built up
+elect	choose
+elects	chooses
+elected	chose
+election	choice
